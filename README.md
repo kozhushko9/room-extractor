@@ -173,6 +173,20 @@ Current limitations include:
 
 ---
 
+## Next Steps
+
+Possible improvements include:
+
+- perspective-aware wall rectification
+- robust wall graph optimization
+- orthogonal polygon refinement
+- automatic wall thickness estimation
+- room type classification
+- learning-based wall segmentation using a neural network
+- graph-based room topology analysis
+
+---
+
 ## Result
 
 The pipeline:
