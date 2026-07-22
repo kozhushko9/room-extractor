@@ -216,7 +216,10 @@ Clone the repository. To build and run the container in one step:
 
 ```bash
 sudo docker compose up --build
+```
+
+To run with a specific image:
 
 ```bash
-
 sudo docker compose run --rm room-extractor app/data/input2.webp
+```
