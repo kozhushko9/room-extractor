@@ -67,7 +67,7 @@ def detect_junctions(skeleton):
 
 def prune_branches(
         skeleton,
-        max_length=8,
+        max_length=15,
         iterations=15):
 
     skel = skeleton.copy()

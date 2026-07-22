@@ -155,6 +155,8 @@ For every processed image the pipeline generates:
 
 The current implementation assumes:
 
+- the background of the image is nearly pure white (values 245–255)
+- the wall color is the most frequent color immediately bordering that background
 - apartment walls form closed regions
 - doors are closed by the upper wall visible in the render
 - walls are the dominant structural objects
@@ -213,4 +215,8 @@ This project is containerized and can be run using Docker Compose.
 Clone the repository. To build and run the container in one step:
 
 ```bash
-docker compose up --build
+sudo docker compose up --build
+
+```bash
+
+sudo docker compose run --rm room-extractor app/data/input2.webp

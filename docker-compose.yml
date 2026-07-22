@@ -3,6 +3,6 @@ services:
     build: .
     container_name: room-extractor
     volumes:
-      - ./app/data:/app/data
-      - ./app/output:/app/output
-    command: python main.py app/data/input.webp
+      - ./app/data:/app/app/data
+      - ./app/output:/app/app/output
+    command: app/data/input.webp

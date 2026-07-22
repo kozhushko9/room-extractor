@@ -110,7 +110,7 @@ def line_confidence(image):
 
         length = np.hypot(x2 - x1, y2 - y1)
 
-        if length < 25:
+        if length < 50:     # ignore very short lines
             continue
 
         cv2.line(
@@ -163,7 +163,7 @@ def cleanup(mask):
 
         area = stats[i, cv2.CC_STAT_AREA]
 
-        if area > 100:
+        if area > 10000:
             clean[labels == i] = 255
 
     return clean

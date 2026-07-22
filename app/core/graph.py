@@ -235,8 +235,8 @@ def build_graph(skeleton_result):
         )
 
     return {
-        "nodes": nodes,
-        "edges": edges,
-        "graph": graph,
-        "debug": debug
+        "nodes": nodes,           # list of dicts
+        "edges": edges,           # list of dicts with rich info
+        "graph": graph,           # adjacency list (for graph algorithms)
+        "debug": debug            # visualization image
     }

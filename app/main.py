@@ -70,7 +70,19 @@ def main():
 
     # Save results
     for name, img in debug_views.items():
-        cv2.imwrite(output_dir / f"{name}.png", img)
+
+        if img is None:
+            print(f"{name}: None")
+            continue
+
+        if img.size == 0:
+            print(f"{name}: empty")
+            continue
+
+        cv2.imwrite(
+            str(output_dir / f"{name}.png"),
+            img
+        )
 
 if __name__ == "__main__":
     main()
